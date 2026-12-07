@@ -129,7 +129,7 @@ export function ContextFields({ p, up }: { p: Profile; up: (patch: Partial<Profi
 
       {p.gender === 'female' && (
         <>
-          <T v="h3" style={{ marginTop: 14 }}>Women's health</T>
+          <T v="h3" style={{ marginTop: 14 }}>Women&apos;s health</T>
           <Row style={{ flexWrap: 'wrap' }} gap={8}>
             {MODES.map(([m, label]) => <Pill key={m} label={label} on={w.mode === m} onPress={() => setW({ mode: m })} />)}
           </Row>

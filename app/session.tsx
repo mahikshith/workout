@@ -590,7 +590,7 @@ export default function SessionScreen() {
           ) : (
             <View style={{ gap: 12 }}>
               <T v="h2">End workout early?</T>
-              <T v="body" color={c.muted}>{done} of {total} sets logged · {fmtTime(elapsed)}. Sets you didn't log aren't saved.</T>
+              <T v="body" color={c.muted}>{done} of {total} sets logged · {fmtTime(elapsed)}. Sets you didn&apos;t log aren&apos;t saved.</T>
               <Button title="Save and finish" icon="checkmark" onPress={save} />
               <Button title="Keep going" kind="ghost" onPress={keepGoing} />
               <Tap onPress={drop} style={s.discard}><T v="h3" color={c.danger}>Discard workout</T></Tap>
@@ -709,7 +709,7 @@ function SwapSheet({ ex, place, profile, sessionsDone, logged, onPick }: {
     <View style={{ gap: 10 }}>
       <View style={{ gap: 2 }}>
         <T v="h2" numberOfLines={2}>Swap {ex.name}</T>
-        <T v="small" numberOfLines={1}>{logged ? `Your ${logged} logged ${logged === 1 ? 'set stays' : 'sets stay'} · ` : ''}What's wrong?</T>
+        <T v="small" numberOfLines={1}>{logged ? `Your ${logged} logged ${logged === 1 ? 'set stays' : 'sets stay'} · ` : ''}What&apos;s wrong?</T>
       </View>
       <View style={s.chips}>
         {WHY.map((w) => <Chip key={w.id} label={w.label} icon={w.icon} on={why === w.id} onPress={() => setWhy(why === w.id ? null : w.id)} />)}
