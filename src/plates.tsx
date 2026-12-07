@@ -27,7 +27,7 @@ export function PlateSheet({ open, onClose, kg }: { open: boolean; onClose: () =
       <View style={{ gap: 16 }}>
         <T v="h2">Plates for {total} kg</T>
         {total < bar ? (
-          <T v="body" color={c.soft}>That's less than the bar ({bar} kg). Use a lighter bar or dumbbells.</T>
+          <T v="body" color={c.soft}>That&apos;s less than the bar ({bar} kg). Use a lighter bar or dumbbells.</T>
         ) : (
           <>
             <T v="small">Each side of the bar, from the inside out:</T>
@@ -40,7 +40,7 @@ export function PlateSheet({ open, onClose, kg }: { open: boolean; onClose: () =
               )) : <T v="body" color={c.soft}>Just the bar</T>}
             </Row>
             {side.length > 0 && <T v="body">{side.join(' + ')} kg on each side</T>}
-            {left > 0 && <T v="small" color={dom.kcal}>{left} kg can't be made with standard plates. Round to the nearest you can load.</T>}
+            {left > 0 && <T v="small" color={dom.kcal}>{left} kg can&apos;t be made with standard plates. Round to the nearest you can load.</T>}
           </>
         )}
         <Row gap={12} style={{ alignItems: 'center', justifyContent: 'space-between' }}>
